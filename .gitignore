@@ -1,0 +1,9 @@
+.idea/*
+!/.idea/externalDependencies.xml
+*.iml
+target/
+out/
+.DS_Store
+.env
+*.class
+*.log
