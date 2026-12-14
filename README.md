@@ -16,6 +16,9 @@ Der Agent (z. B. DeepSeek) klont das Projekt in den Ordner, den ihr in ihm als W
 Klone den Branch main von https://github.com/grabow/DB-Labor5-GadgetDB.git
 in den Unterordner DB-Labor5-GadgetDB des aktuellen Workspace.
 Existiert der Ordner schon, überschreibe nichts und frage nach.
+Ist Git nicht installiert, lade stattdessen
+https://github.com/grabow/DB-Labor5-GadgetDB/archive/refs/heads/main.zip
+und entpacke es so, dass pom.xml direkt in DB-Labor5-GadgetDB liegt.
 Lies danach die AGENTS.md darin und richte das Projekt danach ein.
 Nenne mir am Ende den vollständigen Pfad, den ich in IntelliJ öffnen muss.
 ```
@@ -32,6 +35,9 @@ in IntelliJ und prüft, dass sich `GUI.form` grafisch öffnen lässt.
    mit Port-Mapping `1521:1521` starten. In Docker Desktop unter **Containers** nachsehen,
    nicht unter **Images** einen weiteren Container starten.
 2. In IntelliJ IDEA **Get from VCS** wählen und `https://github.com/grabow/DB-Labor5-GadgetDB.git` klonen.
+   **Ohne Git:** Das [ZIP herunterladen](https://github.com/grabow/DB-Labor5-GadgetDB/archive/refs/heads/main.zip),
+   entpacken und in IntelliJ über **Open** den Ordner öffnen, in dem `pom.xml` liegt. Spätere Änderungen
+   am Projekt bekommt ihr dann nur durch erneutes Herunterladen in einen neuen Ordner.
 3. Als Projekt-SDK **JDK 21** auswählen (mindestens 17). Bei Nachfrage das Maven-Projekt laden.
    IntelliJ lädt den Oracle-JDBC-Treiber und die übrigen Bibliotheken automatisch.
 4. Der **Swing UI Designer** ist als erforderliches Plugin eingetragen. Falls IntelliJ beim

@@ -11,6 +11,8 @@ Tests noch Projektdateien. Löse keine Laboraufgaben und überschreibe keine lok
    Liegt diese Datei in einem bereits geklonten Projekt, klone es nicht erneut.
    Prüfe den aktuellen Branch und vorhandene Änderungen. Für den Einstieg ist
    `main` vorgesehen. Wechsle bei abweichendem Stand nicht ungefragt den Branch.
+   Fehlt der Ordner `.git`, stammt das Projekt aus dem ZIP-Download. Die Branch-Prüfung
+   entfällt dann. Installiere Git dafür nicht und lege kein neues Repository an.
 2. Prüfe IntelliJ IDEA, JDK 21 (mindestens 17) und `docker info`.
    Starte Docker Desktop bei Bedarf. IntelliJs integriertes Maven reicht aus.
 3. Frage vor der Installation, Aktivierung oder Aktualisierung von Software und Plugins
