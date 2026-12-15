@@ -462,6 +462,22 @@ public class GuiTests extends AssertJSwingJUnitTestCase {
     }
 
     @Test
+    public void SEARCH_SHOULD_MATCH_KEYWORDS_OR_DESCRIPTION_IGNORING_CASE() {
+        GuiTestNames.getCONNECTION_BUTTON(window).click();
+        login("abc@web.de", "abc");
+
+        // "nerd" occurs only in LOOI's keywords.
+        GuiTestNames.getGADGET_TEXTFIELD(window).setText("NeRd");
+        GuiTestNames.getSEARCH_BUTTON(window).click();
+        GuiTestNames.getGADGET_TEXTFIELD(window).requireText("https://looirobot.com/products/looi-robot");
+
+        // "Seil" occurs only in the bike lock's description.
+        GuiTestNames.getGADGET_TEXTFIELD(window).setText("sEiL");
+        GuiTestNames.getSEARCH_BUTTON(window).click();
+        GuiTestNames.getGADGET_TEXTFIELD(window).requireText("https://tex-lock.com/");
+    }
+
+    @Test
     public void SEARCH_SHOULD_RETURN_CORRECT_GADEGT() {
         // Login with a user (e.g., abc@web.de)
         GuiTestNames.getCONNECTION_BUTTON(window).click();
