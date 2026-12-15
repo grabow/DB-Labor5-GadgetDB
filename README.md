@@ -106,7 +106,19 @@ unvollständigen Schema bitte im Labor nachfragen und keine Tabellen löschen.
 
 `mvn test` prüft den Starter ohne Datenbank. Die [GUI-Tests](src/test/java/edu/hsog/db/GuiTests.java)
 sind für die schrittweise fertiggestellte Aufgabe gedacht. **Jeder GUI-Test setzt die Labordaten zurück**
-und steuert die Maus. Unter macOS ggf. die Bedienungshilfen für IntelliJ freigeben.
+und steuert Maus und Tastatur. **Benutzt beides während des Testlaufs nicht selbst.**
+
+### macOS: IntelliJ IDEA für GUI-Tests freigeben
+
+Damit die GUI-Tests Maus und Tastatur steuern können, benötigt IntelliJ IDEA unter macOS
+Zugriff auf die Bedienungshilfen. Prüft diese Berechtigung vor dem ersten GUI-Test:
+
+1. Öffnet **Systemeinstellungen → Datenschutz & Sicherheit → Bedienungshilfen**.
+2. Aktiviert **IntelliJ IDEA**. Fehlt die App in der Liste, klickt auf **+**, wählt
+   **IntelliJ IDEA** im Ordner **Programme** aus und klickt auf **Öffnen**.
+3. Startet IntelliJ IDEA bei Bedarf neu.
+
+### GUI-Tests starten
 
 Setzt im Designer die Eigenschaft `name` auf `exitJBtn`, `countJBtn` bzw. `countJLbl`.
 Nach der Implementierung von `count()` wählt ihr oben in IntelliJ die mitgelieferte
