@@ -63,6 +63,10 @@ Kein manuelles SQL-Skript, kein Hinzufügen von JAR-Dateien und kein SQL Develop
 Startet die Anwendung mit dem IntelliJ-Compiler. Ohne aktiven Swing UI Designer oder bei
 einem reinen Maven-Build bleibt das Fenster auch nach Änderungen an `GUI.form` leer.
 
+Für Gadget-Bilder unterstützt [Converter](src/main/java/edu/hsog/db/Converter.java)
+PNG, JPEG und WebP. Bei WebP wird nur die Vorschau skaliert. Im BLOB bleibt die
+Originaldatei erhalten. Maven lädt die WebP-Bibliothek automatisch.
+
 ## Lokale Datenbank
 
 Nutzt den vorhandenen Container aus `grabow/oracle-free` mit Service `FREE`,
